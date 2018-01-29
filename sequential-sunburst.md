@@ -52,7 +52,8 @@ const DefaultOptions = {
 }
 ```
 * sequence: id of sequence div
-* sequence: id of sequence div
+* explanation: id of explanation div
+* percentage: id of percentage div
 ## breadcrumb
 breadcrumb size
 ## legendMargin
