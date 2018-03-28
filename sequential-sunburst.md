@@ -4,14 +4,14 @@
 * [API](#api)
 # Quick Reference
 ```javascript
-import { SequentialSunburst } from 'vizart-hierarchy';
+import { sequentialSunburst, buildHierarchy } from 'vizart-hierarchy';
 import 'vizart-hierarchy/dist/vizart-hierarchy.css';
 
 d3.text("./data/visit-sequences.csv", (text)=> {
-	let csv = d3.csvParseRows(text);
-	let json = VizArtHierarchy.buildHierarchy(csv);
+	const csv = d3.csvParseRows(text);
+	const json = buildHierarchy(csv);
 
-	let sunburst = SequentialSunburst('#chart', {
+	const sunburst = sequentialSunburst('#chart', {
 		chart: {
 			margin: {
 				top: 40,
@@ -20,11 +20,12 @@ d3.text("./data/visit-sequences.csv", (text)=> {
 				right: 0
 			},
 		},
-	},{
-		sequence: '#sequence',
-		explanation: '#explanation',
-		percentage: '#percentage'
-	});
+                uiConfig: {
+		    sequence: '#sequence',
+		    explanation: '#explanation',
+		    percentage: '#percentage'
+	        }
+	},);
 
 	sunburst.render(json);
 	sunburst.drawLegend('#legend')
