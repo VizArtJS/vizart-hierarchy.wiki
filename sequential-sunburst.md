@@ -44,7 +44,7 @@ const DefaultOptions = {
   },
 };
 ```
-## constructor uiConfig
+## uiConfig options
 ```javascript
 {
     sequence: '#sequence',
