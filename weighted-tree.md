@@ -4,11 +4,11 @@
 * [API](#api)
 # Quick Reference
 ```javascript
-import { WeightedTree } from 'vizart-hierarchy';
+import { weightedTree } from 'vizart-hierarchy';
 import 'vizart-hierarchy/dist/vizart-hierarchy.css';
 
 d3.json("./data/flare.json", (data)=> {
-	let chart = WeightedTree('#chart', {
+	const chart = weightedTree('#chart', {
 		chart: {
 			margin: {
 				top: 40,
