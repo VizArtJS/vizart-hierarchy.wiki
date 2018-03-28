@@ -3,7 +3,7 @@
 * [API](#api)
 # Quick Reference
 ```javascript
-import { CirclePack } from 'vizart-hierarchy';
+import { circlePack } from 'vizart-hierarchy';
 import 'vizart-hierarchy/dist/vizart-hierarchy.css';
 
 const options = {
@@ -18,11 +18,12 @@ const options = {
 };
 
 
-let chart = new VizArtHierarchy.CirclePack('#chart', options);
-$.getJSON('./data/library.json', function(data){
-	chart.render(data);
-	chart.createLegend('#legendCircles');
-});
+const chart = circlePack('#chart', options);
+
+// get your data somewhere...
+const data = ...
+chart.render(data);
+chart.createLegend('#legendCircles');
 	
 ```
 # API
