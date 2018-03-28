@@ -4,11 +4,11 @@
 * [API](#api)
 # Quick Reference
 ```javascript
-import { IcicleTree } from 'vizart-hierarchy';
+import { icicleTree } from 'vizart-hierarchy';
 import 'vizart-hierarchy/dist/vizart-hierarchy.css';
 
 d3.json("./data/flare.json", (data)=> {
-	let chart = new IcicleTree('#chart', {
+	const chart = icicleTree('#chart', {
 		chart: {
 			margin: {
 				top: 40,
