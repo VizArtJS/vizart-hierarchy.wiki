@@ -4,11 +4,11 @@
 * [API](#api)
 # Quick Reference
 ```javascript
-import { Sunburst } from 'vizart-hierarchy';
+import { sunburst } from 'vizart-hierarchy';
 import 'vizart-hierarchy/dist/vizart-hierarchy.css';
 
 d3.json("./data/flare.json", (data)=> {
-	let chart = Sunburst('#chart', {
+	const chart = sunburst('#chart', {
 		chart: {
 			margin: {
 				top: 40,
